@@ -1,0 +1,13 @@
+import React from "react";
+
+export default function Filter() {
+  return (
+    <div>
+      <div class="flex gap-2">
+        <span class="size-3 animate-ping rounded-full bg-indigo-600"></span>
+        <span class="size-3 animate-ping rounded-full bg-indigo-600 [animation-delay:0.2s]"></span>
+        <span class="size-3 animate-ping rounded-full bg-indigo-600 [animation-delay:0.4s]"></span>
+      </div>
+    </div>
+  );
+}
